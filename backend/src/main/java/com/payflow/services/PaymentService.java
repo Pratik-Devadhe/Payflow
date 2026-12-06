@@ -38,7 +38,7 @@ public class PaymentService {
 
 //    1. create payment;
 
-//    dive into 2 parts i: payment creation  ii: transaction completion;
+//    divided into 2 parts i: payment creation  ii: transaction completion;
 
 
     @Transactional
